@@ -30,4 +30,4 @@ Ready to get started? Head over to the official releases page to download the la
 👉 **[Download from Releases](../../releases)**
 
 *Note: Make sure to use your free 7-day trial key provided above upon the initial launch.*
-                                 
+                                  
